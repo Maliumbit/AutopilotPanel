@@ -21105,7 +21105,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 512.572 325.882 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21368,7 +21368,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 524.002 325.882 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21631,7 +21631,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 535.432 325.882 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21894,7 +21894,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 546.862 325.882 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22157,7 +22157,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 558.292 325.882 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22420,7 +22420,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 569.722 325.882 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22683,7 +22683,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10uF"
 			(at 526.542 431.292 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24091,7 +24091,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 455.422 325.882 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27654,7 +27654,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 581.152 325.882 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31390,7 +31390,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 443.992 325.882 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33506,7 +33506,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7u"
+		(property "Value" "4.7uF"
 			(at 473.71 389.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36706,7 +36706,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7u"
+		(property "Value" "4.7uF"
 			(at 462.28 389.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37940,7 +37940,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7u"
+		(property "Value" "4.7uF"
 			(at 500.38 412.7499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42898,7 +42898,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 432.562 325.882 0)
 			(show_name no)
 			(do_not_autoplace no)

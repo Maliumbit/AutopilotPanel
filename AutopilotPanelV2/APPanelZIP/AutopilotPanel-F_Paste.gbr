@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.4*%
-%TF.CreationDate,2026-12-02T20:10:02+01:00*%
+%TF.CreationDate,2026-12-02T20:18:11+01:00*%
 %TF.ProjectId,AutopilotPanel,4175746f-7069-46c6-9f74-50616e656c2e,rev?*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Paste,Top*%
 %TF.FilePolarity,Positive*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.4) date 2026-12-02 20:10:02*
+G04 Created by KiCad (PCBNEW 10.0.4) date 2026-12-02 20:18:11*
 %MOMM*%
 %LPD*%
 G01*
@@ -764,7 +764,7 @@ X235400000Y-91900000D03*
 X235400000Y-93800000D03*
 %TD*%
 D14*
-%TO.C,D17*%
+%TO.C,D17 3V3*%
 X225425000Y-68800000D03*
 X227475000Y-68800000D03*
 %TD*%
@@ -917,7 +917,7 @@ X147500000Y-87275000D03*
 X147500000Y-88925000D03*
 %TD*%
 D14*
-%TO.C,D16*%
+%TO.C,D16 5V*%
 X234025000Y-110300000D03*
 X236075000Y-110300000D03*
 %TD*%
